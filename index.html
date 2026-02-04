@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Lab 1 </title>
+        <style>
+            body {
+                margin: 0;
+                padding: 20px;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                font-family: Arial, sans-serif;
+                transition: background 0.3s ease;
+                background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            }
+            
+            .title {
+                color: white;
+                font-size: 32px;
+                font-weight: bold;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+            
+            .instructions {
+                color: rgba(255, 255, 255, 0.8);
+                font-size: 16px;
+                margin-bottom: 30px;
+                text-align: center;
+                line-height: 1.5;
+            }
+            
+            .controls {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+                padding: 30px 50px;
+                border-radius: 20px;
+                border: 1px solid rgba(255, 255, 255, 0.18);
+            }
+            
+            p {
+                margin: 0 0 15px 0;
+                font-weight: bold;
+                color: white;
+                font-size: 18px;
+                text-align: center;
+            }
+            
+            button {
+                padding: 12px 35px;
+                margin: 5px;
+                font-size: 16px;
+                font-weight: 600;
+                border: 1px solid rgba(255, 255, 255, 0.3);
+                border-radius: 12px;
+                cursor: pointer;
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+                color: white;
+                transition: all 0.3s ease;
+            }
+            
+            button:hover {
+                background: rgba(255, 255, 255, 0.2);
+                transform: translateY(-3px);
+                box-shadow: 0 6px 20px 0 rgba(31, 38, 135, 0.4);
+                border: 1px solid rgba(255, 255, 255, 0.5);
+            }
+            
+            button:active {
+                transform: translateY(-1px);
+                box-shadow: 0 3px 10px 0 rgba(31, 38, 135, 0.3);
+            }
+            
+            button.selected {
+                background: rgba(255, 255, 255, 0.25);
+                border: 2px solid rgba(255, 255, 255, 0.8);
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.6),
+                            0 0 40px rgba(255, 255, 255, 0.4),
+                            inset 0 0 10px rgba(255, 255, 255, 0.2);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="title">Lab 1</div>
+        <div class="instructions">
+            Press keys like Z-M and Q-U to play notes<br>
+            Ceyda Topcu (ct3131)<br>
+            Background will change and form gradients as you play more tha on enote
+        </div>
+        <div class="controls">
+            <p>Choose waveform</p>
+            <button id="sine-button" class="selected">Sine</button>
+            <button id="sawtooth-button">Sawtooth</button>
+        </div>
+    </body>
+    <script src="main.js"></script>
+</html>
